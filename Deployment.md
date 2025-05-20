@@ -31,4 +31,4 @@ Windows users may run the above Docker Compose deployment via Docker Desktop. Af
 
 ## Option 2: Batch File
 
-A batch file is provided to run a simple openfsd server using SQLite for persistent storage. Simply download the batch file, place it in the folder you would like the database file to reside, and run it.
+A batch file is provided to run a simple openfsd server using SQLite for persistent storage. Simply download the batch file, place it in the folder where you would like the database file to reside, then run it.
