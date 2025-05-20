@@ -2,11 +2,11 @@
 
 openfsd consists of two modules ran as separate processes:
 1. The FSD server itself
-2. An HTTP server running a REST API and a basic frontend
+2. An HTTP server serving a REST API and a basic frontend
 
-FSD conventionally listens on port 6809/tcp. Sweatbox clients connect to 6810/tcp. Openfsd makes no distinction between a "normal" and "sweatbox" connection—they are both treated identically. You may configure as many listen addresses as you'd like.
+FSD conventionally listens on port 6809/tcp. Sweatbox clients use 6810/tcp. Openfsd makes no distinction between a "normal" and "sweatbox" connection — they are treated identically.
 
-The FSD server module exposes a lightweight HTTP server allowing a separate REST HTTP server process to obtain real-time information on the network e.g. as who is currently connected, kicking users, etc. The API for this system is proprietary and is not designed to be interacted with directly by the end-user.
+The FSD server module exposes its own HTTP endpoint allowing the separate REST API process to interface with FSD e.g. who is currently connected, kicking users, etc. The API for this system is proprietary and is not designed to be interacted with directly by the end-user.
 
 # Docker
 
