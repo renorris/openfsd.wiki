@@ -10,6 +10,8 @@ The FSD server exposes its own lightweight web server allowing the main webserve
 
 A sample compose file is provided, orchestrating a complete openfsd deployment utilizing an SQLite database shared by both processes. Most people running a small server should consider using this deployment scheme, ensuring that they periodically back up the SQLite `.db` file.
 
+## Quick Start
+
 1. **Clone the Repository**:
    ```bash
    git clone https://github.com/renorris/openfsd.git
@@ -20,6 +22,10 @@ A sample compose file is provided, orchestrating a complete openfsd deployment u
    ```bash
    docker-compose up -d
    ```
+
+## Manual deployments, k8s, etc.
+
+The FSD and webserver images can be pulled directly from the openfsd [container registry](https://github.com/renorris/openfsd/pkgs/container/openfsd).
 
 # Windows
 
