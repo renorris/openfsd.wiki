@@ -1,6 +1,5 @@
-# Persistent Server Configuration
-
-Shared configuration values are persisted in the database.
+# Persistent Configuration
+Some configuration is persisted in the database. These values are shared between the FSD and webserver processes.
 
 | Key | Description | Default |
 | --- | ----------- | ------- |
@@ -14,7 +13,7 @@ Shared configuration values are persisted in the database.
 
 ## FSD Server
 
-FSD Server environment variable configuration:
+FSD-server-specific environment variables are configured as such:
 
 | Name                        | Description                                            | Default        |
 |-----------------------------|--------------------------------------------------------|----------------|
@@ -28,7 +27,7 @@ FSD Server environment variable configuration:
 
 ## Web Server
 
-Web server environment variable configuration:
+Webserver-specific environment variables are configured as such:
 
 | Name                        | Description                                            | Default        |
 |-----------------------------|--------------------------------------------------------|----------------|
