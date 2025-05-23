@@ -22,7 +22,14 @@ TODO
 
 ## Swift
 
-TODO
+1. In the Settings > Servers menu: Make a new server entry for openfsd with the correct address and port.
+2. Select **FSD (Private)** for the "Eco." field
+3. Select **FSD [VATSIM]** for the "Type" field.
+4. In the FSD tab, enable the following flags (send and receive to TRUE):
+   - "Parts"
+   - "Gnd. flag"
+   - "Send visual pos."
+5. Leave the "Fast pos" flag unchecked.
 
 ## vPilot
 
