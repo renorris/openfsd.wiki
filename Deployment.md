@@ -43,3 +43,5 @@ Windows users may run the above Docker Compose deployment via Docker Desktop. Af
 ![FACEC94A-FA3A-4A2D-903D-A166852C50FF](https://github.com/user-attachments/assets/61bf5f08-fd5e-4b61-9b74-348e57577191)
 
 5. Open your web browser, navigate to [http://localhost:8000](http://localhost:8000), and log in with these credentials.
+
+To reset the database, delete the created `openfsd.db` file located next to `run-windows.bat`.
