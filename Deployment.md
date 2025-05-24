@@ -35,4 +35,11 @@ Windows users may run the above Docker Compose deployment via Docker Desktop. Af
 
 ## Option 2: Batch File
 
-A batch file is provided to run a simple openfsd server using SQLite for persistent storage. Simply download the batch file, place it in the folder where you would like the database file to reside, then run it.
+1. Install the [Go Programming Language](https://go.dev/dl/)
+2. [Download](https://github.com/renorris/openfsd/archive/refs/heads/main.zip) the openfsd repository, unzip, navigate into the created folder, then click `run-windows.bat`.
+3. Wait for the downloads to complete and for the server to start. 
+4. Scroll up in the popup window until you find the **DEFAULT ADMINISTRATOR CREDENTIALS**:
+
+![FACEC94A-FA3A-4A2D-903D-A166852C50FF](https://github.com/user-attachments/assets/61bf5f08-fd5e-4b61-9b74-348e57577191)
+
+5. Open your web browser, navigate to [http://localhost:8000](http://localhost:8000), and log in with these credentials.
