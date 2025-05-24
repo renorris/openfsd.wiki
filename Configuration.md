@@ -1,6 +1,14 @@
 # Persistent Configuration
 Some configuration is persisted in the database. These values are shared between the FSD and webserver processes.
 
+**NOTE:** The most important values to notice here are:
+1. `FSD Server Hostname`
+2. `API Server Base URL`
+
+Use the frontend web interface (**Configure Server** button) to set these values.
+
+See below:
+
 | Key | Description | Default |
 | --- | ----------- | ------- |
 | Welcome Message | Message sent to FSD clients upon successful connection | Connected to openfsd |
