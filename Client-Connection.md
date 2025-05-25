@@ -18,6 +18,10 @@ Newer versions of VRC such as 1.3.0 use the new VATSIM fsd-jwt authentication sy
 
 ## Euroscope
 
+See [here](https://github.com/renorris/openfsd-client-patch-utility).
+
+## vatSys
+
 TODO
 
 ## Swift
@@ -37,4 +41,4 @@ See [vPilot Patch Utility](https://github.com/renorris/vpilot-patch-utility)
 
 ## xPilot
 
-TODO
+See [here](https://github.com/renorris/openfsd-client-patch-utility).
