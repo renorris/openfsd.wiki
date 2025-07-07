@@ -32,7 +32,7 @@ FSD-server-specific environment variables are configured as such:
 | DATABASE_MAX_CONNS         | Maximum number of database connections. For small servers, leaving this at 1 is fine.                 | 1              |
 | NUM_METAR_WORKERS          | Number of METAR fetch workers to run.                  | 4              |
 | SERVICE_HTTP_LISTEN_ADDR   | Internal HTTP service listen address                            | :13618         |
-| CONNECTION_TIMEOUT_SECONDS | Seconds after which FSD connections will be closed for inactivity | 30 |
+| CONNECTION_TIMEOUT_SECONDS | Seconds after which FSD connections will be closed for inactivity. WARNING: setting this any lower than 30 seconds can break your server. | 30 |
 
 ## Web Server
 
