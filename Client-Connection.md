@@ -20,6 +20,8 @@ Newer versions of VRC such as 1.3.0 use the new VATSIM fsd-jwt authentication sy
 
 See [here](https://github.com/renorris/openfsd-client-patch-utility).
 
+Some additional 3rd party work can be found here: [github.com/Misaka-Nnnnq/openfsd-patch-for-es](https://github.com/Misaka-Nnnnq/openfsd-patch-for-es)
+
 ## vatSys
 
 TODO
